@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-pre-seed-investors",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Stage-filtered investor outreach lists with partner contacts, via the Apify Startup Investors Data Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-pre-seed-investors",
+      "source": "./apify-pre-seed-investors",
+      "skills": "./",
+      "description": "Build fundraising outreach lists of pre-seed, seed, and early-stage investors filtered by industry, firm type, and country, with partner contacts, emails when available, and check sizes.",
+      "keywords": ["apify", "pre-seed", "investors", "fundraising", "outreach", "venture-capital", "angel-investors", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
